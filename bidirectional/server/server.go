@@ -7,7 +7,7 @@ package main
 import (
 	"errors"
 	"fmt"
-	proto "grpc/protoc"
+	proto "grpc/bidirectional/protoc"
 	"io"
 	"net"
 	"strconv"
